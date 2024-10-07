@@ -1,9 +1,9 @@
 = 1-Wire =
 '''1-Wire''' est un ''bus série semi-duplex câblé'' conçu par '''Dallas Semiconductor''' qui fournit une communication de données à faible vitesse (16,3 kbit/s ) et une tension d'alimentation sur un seul conducteur.
 
-Le protocole '''1-Wire''' est similaire au protocole I2C , mais avec des débits de données inférieurs et une portée plus longue. Il est généralement utilisé pour ''communiquer'' avec de petits appareils peu coûteux tels que des thermomètres numériques et des instruments météorologiques. Un réseau d'appareils '''1-Wire''' avec un appareil maître associé est appelé MicroLAN . Le protocole est également utilisé dans les petites clés électroniques appelées '''clé Dallas''' ou '''iButton'''.
+Le protocole '''1-Wire''' est similaire au protocole [http://electro8051.free.fr/I2C/busi2c.htm I2C] , mais avec des débits de données inférieurs et une portée plus longue. Il est généralement utilisé pour ''communiquer'' avec de petits appareils peu coûteux tels que des thermomètres numériques et des instruments météorologiques. Un réseau d'appareils '''1-Wire''' avec un appareil maître associé est appelé MicroLAN . Le protocole est également utilisé dans les petites clés électroniques appelées '''clé Dallas''' ou '''iButton'''.
 
-L'une des caractéristiques distinctives du ''bus'' est la possibilité d'utiliser seulement deux conducteurs : les données et la terre. Pour ce faire, les appareils 1-Wire intègrent un petit '''condensateur''' (~800 pF ) pour stocker la charge, qui alimente l'appareil pendant les périodes où la ligne de données est active.  
+L'une des caractéristiques distinctives du ''bus'' est la possibilité d'utiliser seulement deux conducteurs : les données et la terre. Pour ce faire, les appareils '''1-Wire''' intègrent un petit '''condensateur''' (~800 pF ) pour stocker la charge, qui alimente l'appareil pendant les périodes où la ligne de données est active.  
 
 [[https://github.com/UseCodeVtk/R1.03/blob/main/cle-dallas-ibutton.png|thumb|Caption text]]
 
