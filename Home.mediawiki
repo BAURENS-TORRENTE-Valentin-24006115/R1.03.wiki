@@ -1,4 +1,5 @@
 = RADIO INDENTIFICATION =
+
 La '''Radio-Identification''', souvent nommée '''RFID''' (en anglais: Radio Frequency Identification), Permet de ''mémoriser'' et ''récupérer des données à distance'' via des '''radio-étiquette'''.
 
 Les '''radio-étiquette''' sont des objets collés ou incorporés dans des ''objets'', ''produits'' et ''êtres vivants''. celle-ci est équipé d'une '''antenne''' associé une ''puce électronique'' qui reçoit et répond aux requêtes radio émises par l’émetteur-récepteur.
@@ -10,5 +11,3 @@ Ces ''puces électroniques'' contient un identifiant et éventuellement des donn
 Un système de '''radio-identification''' est composé de ''deux entités'' qui ''communiquent'' entre elles :
 * un '''marqueur''', nommé ''radio-étiquette'', tag RFID, ou encore transpondeur, apposé sur l'élément à identifier et encodant des données numériques ; les données sont lues sans ligne de vue directe avec une ''détection automatique'' et avec des ''distances de lecture supérieures'' (de quelques cm (''NFC'') à 20 m selon le type de puces).
 * d’un ou plusieurs ''lecteurs RFID'', appelés aussi ''interrogateurs'', ''coupleurs'', ou ''station de base''.
-
-[[Fichier:lacartertm.jpg|test]]
