@@ -1,4 +1,4 @@
-# RADIO INDENTIFICATION
+# RADIO IDENTIFICATION
 
 La **Radio-Identification**, souvent nommée **RFID** (en anglais: Radio Frequency Identification), Permet de _mémoriser_ et _récupérer des données à distance_ via des _radio-étiquette_.
 
