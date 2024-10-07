@@ -16,8 +16,9 @@ Le système est activé par un transfert d'énergie **électromagnétique**. Le 
 
 Le lecteur envoie des _requêtes_ aux tags RFID pour récupérer des données stockées dans leur mémoire. Le tag, généralement télé-alimenté par le signal du lecteur, génère en premier lieu un code identifiant l’objet sur lequel il est déposé. La communication entre les deux entités s'engage. Le lecteur procède à une écriture d’information dans le tag.
 
-### fréquence
-
+### Fréquence
+![Image des differente frequence utilisé par le RFID](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fr%C3%A9quencesPucesRFIDlamiotFr.jpg/550px-Fr%C3%A9quencesPucesRFIDlamiotFr.jpg)
+***
 Familles de fréquences	| Bandes de fréquences|	Régulations | Portée | Taux de transfert | Capacité de lecture près du métal ou des surfaces mouillées | Type de couplage| ISO/CEI 18000 | Applications typiques
 ---|---|---|---|---|---|---|---|---
 LF | 120–150 kHz | Non régulé | 10 cm-50 cm | Lent | Le meilleur | Couplage inductif | ISO/CEI 18000-Partie 2 | Suivi des animaux, gestion des accès
@@ -26,6 +27,7 @@ UHF | 433 MHz | Appareils de courte portée | 1–100 m | Moyen à rapide | Mauv
 UHF | 865-868 MHz (Europe) 902-928 MHz (Amérique du Nord) | Bande ISM | 1–12 m | Rapide | Mauvais | Couplage électrique | ISO/CEI 18000-Partie 6 | Code-barres EAN, suivi de chemin de fer, système de télécommande
 SHF | 2450-5 800 MH | Bande ISM | 1–2 m | Très rapide | Le pire | Couplage électrique | ISO/CEI 18000-Partie 4 | Télépéage, suivi de chemin de fer, 802.11 WLAN, standards Bluetooth
 ULB | 3.1–10 GHz | ULB | Supérieur à 200 m | Très rapide | - | Couplage électrique | Non défini | -
+
 ## Application
 
 Les différentes **apllication** du RFID sont le:
