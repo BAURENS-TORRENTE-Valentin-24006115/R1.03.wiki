@@ -12,4 +12,4 @@ Ces _puces électroniques_ contient un identifiant et éventuellement des donné
 
 Un système de **radio-identification** est composé de _deux entités_ qui _communiquent_ entre elles :
 * un **marqueur**, nommé _radio-étiquette_, tag RFID, ou encore transpondeur, apposé sur l'élément à identifier et encodant des données numériques ; les données sont lues sans ligne de vue directe avec une _détection automatique_ et avec des _distances de lecture supérieures_ (de quelques cm (_NFC_) à 20 m selon le type de puces).
-* d’un ou plusieurs _lecteurs RFID_, appelés aussi _interrogateurs_, _coupleurs_, ou _station de base_.
+* d’un ou plusieurs **lecteurs RFID**, appelés aussi _interrogateurs_, _coupleurs_, ou _station de base_.
