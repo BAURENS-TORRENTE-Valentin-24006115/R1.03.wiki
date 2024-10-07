@@ -21,7 +21,7 @@ Le lecteur envoie des _requêtes_ aux tags RFID pour récupérer des données st
 ## Application
 
 Les différentes **apllication** du RFID sont le:
-* Accès aux _Transport en commun_ avec comme exemple la [https://www.lametropolemobilite.fr/|Metropole] qui utilise des cartes pour pouvoir utilisé sont réseau
+* Accès aux _Transport en commun_ avec comme exemple [la Metropole](https://www.lametropolemobilite.fr/) qui utilise des cartes pour pouvoir utilisé sont réseau
 * _Guidage_ des personnes. L’office de tourisme des Hautes Terres de Provence (Alpes-de-Haute-Provence) a créé des promenades où les familles vont de lieux en lieux, en glanant des indices que leur dévoilent de faux rochers, dans lesquels sont dissimulés des haut-parleurs, qui se mettent en marche lorsqu'une puce (collée sur un livret « magique ») en est approchée.
 * Circulation des personnes. À l'université de Cornell, accès des étudiants à la bibliothèque à toute heure sans formalité. En France, la clinique de Montfermeil utilise des bracelets équipés de puce RFID pour prévenir l'enlèvement des nouveau-nés.
 * Bibliothéconomie. Bibliothèque de Rennes Métropole au Champs Libres, bibliothèque de Cornell, bibliothèques des Pays-Bas (puce SLI de Philips). Identification de livres pour enfants par le Nabaztag pour téléchargement des livres audio correspondants.
