@@ -27,3 +27,6 @@ Les différentes **apllication** du RFID sont le:
 * Bibliothéconomie. Bibliothèque de Rennes Métropole au Champs Libres, bibliothèque de Cornell, bibliothèques des Pays-Bas (puce SLI de Philips). Identification de livres pour enfants par le Nabaztag pour téléchargement des livres audio correspondants.
 * Parcs de véhicules. Vélos de Vélib' à Paris et de Vélo'v à Lyon, autopartage.
 * Épreuves sportives. Marathon de Paris, semi-marathon Marseille-Cassis), Tour de France). Les puces sont fixées sur une chaussure, un cadre de vélo, ou le dossard des participants pour le chronométrage individuel lors du passage des lignes de départ et d’arrivée.
+
+## Sources
+* [Wikipedia](https://fr.wikipedia.org/wiki/Radio-identification)
