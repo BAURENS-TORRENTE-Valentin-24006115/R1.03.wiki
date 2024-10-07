@@ -7,3 +7,77 @@ L'une des caractéristiques distinctives du ''bus'' est la possibilité d'utilis
 
 [[https://github.com/UseCodeVtk/R1.03/blob/main/cle-dallas-ibutton.png]]
 
+== Exemple Utilisation ==
+Les '''iButtons''' sont connectés aux systèmes de bus 1-Wire au moyen de prises dont les contacts touchent le « couvercle » et la « base » du boîtier. Alternativement, la connexion peut être ''semi-permanente'' avec une prise dans laquelle se clipse '''l'iButton''', mais de laquelle il est facilement retiré.
+
+Chaque puce '''1-Wire''' possède un code d'identification unique. Cette caractéristique fait des puces, en particulier des '''iButtons''', des clés électroniques adaptées. Parmi les utilisations possibles, on peut citer ''les serrures'', les alarmes anti-effraction, les systèmes informatiques, les accessoires approuvés par le fabricant, les horloges de pointage et les clés de messagerie et de maintenance pour les coffres-forts intelligents. Les '''iButtons''' ont été utilisés comme tickets intelligents '''Akbil''' pour les transports publics à Istanbul .
+
+== Type de IButton ==
+{| class="wikitable sortable"
+|+Typenübersicht
+! Typ !! Funktion !! class="unsortable" | Beschreibung
+|-
+| DS1990A, DS1990R || iButton ||  un numéro de série unique au monde dans une ROM 64 bits
+|-
+| DS1991L || Multikey iButton || mémoire non volatile protégée par mot de passe ; n'est plus produit
+|-
+| DS1992L || NVRAM || 1 kBit
+|-
+| DS1993L || NVRAM || 4 kBit
+|-
+| DS1994L || NVRAM || 4 kBit, avec horloge en temps réel (RTC)
+|-
+| DS1995L || NVRAM || 16 kBit
+|-
+| DS1996L || NVRAM || 64 kBit 
+|-
+| DS1982 || add-only EPROM || 1 kBit
+|-
+| DS1985 || add-only EPROM || 16 kBit
+|-
+| DS1986 || add-only EPROM || 64 kBit 
+|-
+| DS1971 || EEPROM || 256 Bit
+|-
+| DS1972 || EEPROM || 1 kBit 
+|-
+| DS1973 || EEPROM || 4 kBit
+|-
+| DS1977 || EEPROM || 32 kByte
+|-
+| DS1904 || Horloge en temps réel (RTC) ||
+|-
+| DS1961S || EEPROM || 1 kBit, avec hachage SHA
+|-
+| DS1963S || NV-RAM ||  4 kBit, avec hachage SHA
+|-
+| DS1954 || iButton cryptographique || Java-powered
+|-
+| DS1955 || iButton cryptographique || Java-powered, (64 kB ROM, 6 kB … 134 kB NVRAM)
+|-
+| DS1957 || iButton cryptographique || Java-powered
+|-
+| DS195x-yyy/RINGzzz || iButton || dans la bague (zzz = taille du diamètre de la bague)
+|-
+| DS1920 || Capteur de température || Résolution 0,5000 °C, −55 … +100 °C, (la résolution peut être augmentée)
+|-
+| DS1921G || Enregistreur de température de 2 Ko || 0,5000 °C Résolution, −40 … +85 °C
+|-
+| DS1921H || Enregistreur de température de 2 Ko || 0,1250 °C Résolution, +15 … +46 °C
+|-
+| DS1921Z || Enregistreur de température de 2 Ko || 0,1250 °C Résolution, −5 … +26 °C
+|-
+| DS1922E || Enregistreur de température de 8 Ko || 0,0625 °C Résolution, +15 … +140 °C
+|-
+| DS1922L || Enregistreur de température de 8 Ko || 0,0625 °C Résolution, −40 … +85 °C
+|-
+| DS2422L || Enregistreur de température de 8 Ko || 0,0625 °C Résolution, −40 … +85 °C; n'est plus produit
+|-
+| DS1922T || Enregistreur de température de 8 Ko || 0,0625 °C Résolution, 0 … +125 °C
+|-
+| DS1923 || Enregistreur de données de 8 Ko || pour l'humidité et la température (0 … 100 % HR et −20 °C … +85 °C, résolution 0,0625 °C)
+|-
+| DS9107 || Capsule iButton || 	(25,4 × 16,6 mm²). Ce boîtier à visser possède l'indice de protection IP68.
+|-
+| DS9108 || Bâton de mesure || pour mesure de température avec 3 × DS1921G
+|}
