@@ -4,4 +4,4 @@ Les '''radio-étiquette''' sont des objets collés ou incorporés dans des ''obj
 
 Ces puces électroniques contient un identifiant et éventuellement des données complémentaires.
 
-![Puces électronique](https://www.rtm.fr/sites/default/files/styles/image_bloc_multiple_paragraphe/public/2019-04/lacarte.jpg?itok=yQBUcHff)
+[[https://www.rtm.fr/sites/default/files/styles/image_bloc_multiple_paragraphe/public/2019-04/lacarte.jpg?itok=yQBUcHff| test]]
