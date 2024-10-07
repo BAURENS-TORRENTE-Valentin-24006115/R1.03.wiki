@@ -11,4 +11,4 @@ Un système de '''radio-identification''' est composé de ''deux entités'' qui 
 * un '''marqueur''', nommé ''radio-étiquette'', tag RFID, ou encore transpondeur, apposé sur l'élément à identifier et encodant des données numériques ; les données sont lues sans ligne de vue directe avec une ''détection automatique'' et avec des ''distances de lecture supérieures'' (de quelques cm (''NFC'') à 20 m selon le type de puces).
 * d’un ou plusieurs ''lecteurs RFID'', appelés aussi ''interrogateurs'', ''coupleurs'', ou ''station de base''.
 
-[[Fichier:rtm.jpg|thumb|exemple de rfid]]
+[[Fichier:lacartertm.jpg|thumb|exemple de rfid]]
