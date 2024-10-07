@@ -13,3 +13,17 @@ Ces _puces électroniques_ contient un identifiant et éventuellement des donné
 Un système de **radio-identification** est composé de _deux entités_ qui _communiquent_ entre elles :
 * un **marqueur**, nommé _radio-étiquette_, tag RFID, ou encore transpondeur, apposé sur l'élément à identifier et encodant des données numériques ; les données sont lues sans ligne de vue directe avec une _détection automatique_ et avec des _distances de lecture supérieures_ (de quelques cm (_NFC_) à 20 m selon le type de puces).
 * d’un ou plusieurs **lecteurs RFID**, appelés aussi _interrogateurs_, _coupleurs_, ou _station de base_.
+
+Le système est activé par un transfert d'énergie **électromagnétique**. Le lecteur agit généralement en maître, il envoie une onde **électromagnétique** en direction de l'objet à identifier. Il active ainsi le marqueur, qui lui renvoie de l'information.
+
+Le lecteur envoie des _requêtes_ aux tags RFID pour récupérer des données stockées dans leur mémoire. Le tag, généralement télé-alimenté par le signal du lecteur, génère en premier lieu un code identifiant l’objet sur lequel il est déposé. La communication entre les deux entités s'engage. Le lecteur procède à une écriture d’information dans le tag.
+
+## Application
+
+Les différentes **apllication** du RFID sont le:
+* Accès aux _Transport en commun_ avec comme exemple la Metropole qui utilise des cartes pour pouvoir utilisé sont réseau
+* _Guidage_ des personnes. L’office de tourisme des Hautes Terres de Provence (Alpes-de-Haute-Provence) a créé des promenades où les familles vont de lieux en lieux, en glanant des indices que leur dévoilent de faux rochers, dans lesquels sont dissimulés des haut-parleurs, qui se mettent en marche lorsqu'une puce (collée sur un livret « magique ») en est approchée.
+* Circulation des personnes. À l'université de Cornell, accès des étudiants à la bibliothèque à toute heure sans formalité. En France, la clinique de Montfermeil utilise des bracelets équipés de puce RFID pour prévenir l'enlèvement des nouveau-nés.
+* Bibliothéconomie. Bibliothèque de Rennes Métropole au Champs Libres, bibliothèque de Cornell, bibliothèques des Pays-Bas (puce SLI de Philips). Identification de livres pour enfants par le Nabaztag pour téléchargement des livres audio correspondants.
+* Parcs de véhicules. Vélos de Vélib' à Paris et de Vélo'v à Lyon, autopartage.
+* Épreuves sportives. Marathon de Paris, semi-marathon Marseille-Cassis), Tour de France). Les puces sont fixées sur une chaussure, un cadre de vélo, ou le dossard des participants pour le chronométrage individuel lors du passage des lignes de départ et d’arrivée.
