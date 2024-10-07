@@ -1,3 +1,6 @@
 La '''Radio Identification''', souvent nommée '''RFID''' (en anglais: Radio Frequency Identification), Permet de ''mémoriser'' et ''récupérer des données à distance'' via des '''radio-étiquette'''.
 
-Les '''radio-étiquette''' sont des objets collés ou incorporés dans des ''objets'', ''produits'' et ''êtres vivants''. celle-ci est équipé d'une '''antenne''' azdazdadazdazda
+Les '''radio-étiquette''' sont des objets collés ou incorporés dans des ''objets'', ''produits'' et ''êtres vivants''. celle-ci est équipé d'une '''antenne''' associé une ''puce électronique'' qui reçoit et répond aux requêtes radio émises par l’émetteur-récepteur.
+
+Ces puces électroniques contient un identifiant et éventuellement des données complémentaires.
+![lacartertm](https://github.com/user-attachments/assets/df4c1a2b-7c4d-426f-8223-5d00cfdce3b5)
