@@ -6,7 +6,7 @@ Les **radio-étiquette** sont des objets collés ou incorporés dans des _objets
 
 Ces _puces électroniques_ contient un identifiant et éventuellement des données complémentaires.
 
-[[https://github.com/UseCodeVtk/R1.03/blob/main/lacartertm.jpg]]
+![carte de bus qui utilise rfid](https://www.rtm.fr/sites/default/files/styles/image_bloc_multiple_paragraphe/public/2019-04/lacarte.jpg?itok=yQBUcHff)
 
 ## Principe
 
