@@ -14,8 +14,7 @@ Chaque puce '''1-Wire''' possède un code d'identification unique. Cette caract�
 
 == Type de IButton ==
 {| class="wikitable sortable"
-|+Typenübersicht
-! Typ !! Funktion !! class="unsortable" | Beschreibung
+! Type !! Fonction !! class="unsortable" | Description
 |-
 | DS1990A, DS1990R || iButton ||  un numéro de série unique au monde dans une ROM 64 bits
 |-
