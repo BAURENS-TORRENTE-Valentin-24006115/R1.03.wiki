@@ -5,12 +5,23 @@ Le protocole '''1-Wire''' est similaire au protocole I2C , mais avec des débits
 
 L'une des caractéristiques distinctives du ''bus'' est la possibilité d'utiliser seulement deux conducteurs : les données et la terre. Pour ce faire, les appareils 1-Wire intègrent un petit '''condensateur''' (~800 pF ) pour stocker la charge, qui alimente l'appareil pendant les périodes où la ligne de données est active.  
 
-[[https://github.com/UseCodeVtk/R1.03/blob/main/cle-dallas-ibutton.png]]
+[[https://github.com/UseCodeVtk/R1.03/blob/main/cle-dallas-ibutton.png|thumb|Caption text]]
 
 == Exemple Utilisation ==
 Les '''iButtons''' sont connectés aux systèmes de bus 1-Wire au moyen de prises dont les contacts touchent le « couvercle » et la « base » du boîtier. Alternativement, la connexion peut être ''semi-permanente'' avec une prise dans laquelle se clipse '''l'iButton''', mais de laquelle il est facilement retiré.
 
 Chaque puce '''1-Wire''' possède un code d'identification unique. Cette caractéristique fait des puces, en particulier des '''iButtons''', des clés électroniques adaptées. Parmi les utilisations possibles, on peut citer ''les serrures'', les alarmes anti-effraction, les systèmes informatiques, les accessoires approuvés par le fabricant, les horloges de pointage et les clés de messagerie et de maintenance pour les coffres-forts intelligents. Les '''iButtons''' ont été utilisés comme tickets intelligents '''Akbil''' pour les transports publics à Istanbul .
+
+Voici d'autres '''utilisation''':
+*Remplacement de clé
+*Suivi du temps des employés
+*Pour identifier les employés du secteur de la restauration aux caisses et aux systèmes de robinetterie.
+*Remplacement de billet/carte de crédit
+*Cryptographie
+*Suivi de la température corporelle centrale également dans le canal vaginal chez les vaches, les chevaux et les chameaux.
+*Enregistrement de la température corporelle humaine (par exemple dans les hôpitaux)
+*Enregistrement de la température corporelle pour déterminer la fertilité des femmes en utilisant la température basale du corps et la méthode symptothermique
+*surveillance à long terme des produits réfrigérés (par exemple produits alimentaires et pharmaceutiques)
 
 == Type de IButton ==
 {| class="wikitable sortable"
@@ -80,4 +91,7 @@ Chaque puce '''1-Wire''' possède un code d'identification unique. Cette caract�
 |-
 | DS9108 || Bâton de mesure || pour mesure de température avec 3 × DS1921G
 |}
+
 == Sources == 
+[https://de.wikipedia.org/wiki/IButton IButton] - 
+[https://en.wikipedia.org/wiki/1-Wire 1-Wire]
