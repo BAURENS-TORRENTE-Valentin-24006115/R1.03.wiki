@@ -80,3 +80,4 @@ Chaque puce '''1-Wire''' possède un code d'identification unique. Cette caract�
 |-
 | DS9108 || Bâton de mesure || pour mesure de température avec 3 × DS1921G
 |}
+== Sources == 
