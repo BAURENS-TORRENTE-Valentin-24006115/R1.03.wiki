@@ -6,10 +6,10 @@ Les '''radio-étiquette''' sont des objets collés ou incorporés dans des ''obj
 
 Ces ''puces électroniques'' contient un identifiant et éventuellement des données complémentaires.
 
+[[https://github.com/UseCodeVtk/R1.03/blob/main/lacartertm.jpg]]
+
 == Principe ==
 
 Un système de '''radio-identification''' est composé de ''deux entités'' qui ''communiquent'' entre elles :
 * un '''marqueur''', nommé ''radio-étiquette'', tag RFID, ou encore transpondeur, apposé sur l'élément à identifier et encodant des données numériques ; les données sont lues sans ligne de vue directe avec une ''détection automatique'' et avec des ''distances de lecture supérieures'' (de quelques cm (''NFC'') à 20 m selon le type de puces).
 * d’un ou plusieurs ''lecteurs RFID'', appelés aussi ''interrogateurs'', ''coupleurs'', ou ''station de base''.
-
-[[https://github.com/UseCodeVtk/R1.03/blob/main/lacartertm.jpg]]
